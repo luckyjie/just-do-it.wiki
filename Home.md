@@ -6,7 +6,9 @@ Welcome to the just-do-it wiki!
 http://rogerdudler.github.io/git-guide/index.zh.html      git - 简明指南
 
 linux下git常用指令：
+
 git clone /path/to/repository     检出到本地仓库
+
 **************本地更新代码并提交*******************
 git pull   更新本地仓库
 git add .  更改后，把所有文件添加暂存区
